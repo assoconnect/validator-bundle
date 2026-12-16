@@ -14,6 +14,13 @@ parameters:
         -
             path: tests/Validator/Constraints/EntityValidatorTest.php
             identifier: argument.type
+        # validateInContext() exists from Symfony 8.1 only: the check is always true on the highest
+        # dependencies and needed on the lowest ones
+        -
+            path: src/Validator/Constraints/ComposeValidator.php
+            identifier: function.alreadyNarrowedType
+            message: '#validateInContext#'
+            reportUnmatched: false
 
 includes:
     - vendor/assoconnect/php-quality-config/phpstan.extension.neon
