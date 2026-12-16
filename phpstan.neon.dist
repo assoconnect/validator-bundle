@@ -19,6 +19,7 @@ parameters:
         -
             path: src/Validator/Constraints/ComposeValidator.php
             identifier: function.alreadyNarrowedType
+            message: '#validateInContext#'
             reportUnmatched: false
 
 includes:

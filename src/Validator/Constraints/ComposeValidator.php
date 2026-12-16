@@ -65,6 +65,7 @@ abstract class ComposeValidator extends ConstraintValidator
 
     /**
      * Symfony 8.1 runs a validator in a context with validateInContext() and deprecates initialize().
+     * The initialize() fallback goes with Symfony 7 support.
      */
     private function validateWith(ConstraintValidator $validator, mixed $value, Constraint $constraint): void
     {

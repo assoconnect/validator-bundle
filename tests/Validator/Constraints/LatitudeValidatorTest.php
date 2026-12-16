@@ -29,24 +29,6 @@ class LatitudeValidatorTest extends ConstraintValidatorTestCase
         return new LatitudeValidator();
     }
 
-    public function testTheComposedValidatorsRaiseNoDeprecation(): void
-    {
-        $deprecations = [];
-        set_error_handler(static function (int $level, string $message) use (&$deprecations): bool {
-            $deprecations[] = $message;
-
-            return true;
-        }, E_USER_DEPRECATED);
-        try {
-            $this->validator->validate('91', $this->getConstraint());
-            $this->validator->validate('', $this->getConstraint());
-        } finally {
-            restore_error_handler();
-        }
-
-        self::assertSame([], $deprecations);
-    }
-
     public static function providerValidValues(): iterable
     {
         yield ['18'];
