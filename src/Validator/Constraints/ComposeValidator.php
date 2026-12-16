@@ -46,9 +46,7 @@ abstract class ComposeValidator extends ConstraintValidator
 
         if ($value === '') {
             if (!$this->isEmptyStringAccepted()) {
-                $validator = new NotBlankValidator();
-                $validator->initialize($this->context);
-                $validator->validate($value, new NotBlank());
+                $this->validateWith(new NotBlankValidator(), $value, new NotBlank());
             }
             return;
         }
@@ -57,9 +55,26 @@ abstract class ComposeValidator extends ConstraintValidator
         $validatorAndConstraints = $this->getValidatorsAndConstraints($value, $constraint);
 
         foreach ($validatorAndConstraints as $validatorAndConstraint) {
-            $validator = $validatorAndConstraint->getValidator();
-            $validator->initialize($this->context);
-            $validator->validate($value, $validatorAndConstraint->getConstraint());
+            $this->validateWith(
+                $validatorAndConstraint->getValidator(),
+                $value,
+                $validatorAndConstraint->getConstraint(),
+            );
         }
+    }
+
+    /**
+     * Symfony 8.1 runs a validator in a context with validateInContext() and deprecates initialize().
+     */
+    private function validateWith(ConstraintValidator $validator, mixed $value, Constraint $constraint): void
+    {
+        if (method_exists($validator, 'validateInContext')) {
+            $validator->validateInContext($value, $constraint, $this->context);
+
+            return;
+        }
+
+        $validator->initialize($this->context);
+        $validator->validate($value, $constraint);
     }
 }
