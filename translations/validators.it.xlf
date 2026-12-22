@@ -1,0 +1,119 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="file.ext">
+        <body>
+            <trans-unit id="1">
+                <source>The value {{ domain }} is not a valid domain name.</source>
+                <target>Il valore {{ domain }} non è un nome di dominio valido.</target>
+            </trans-unit>
+            <trans-unit id="2">
+                <source>The domain {{ domain }} is not setup to received emails.</source>
+                <target>Il dominio {{ domain }} non è configurato per ricevere email.</target>
+            </trans-unit>
+            <trans-unit id="3">
+                <source>The value {{ value }} is not a valid phone number.</source>
+                <target>Il valore {{ value }} non è un numero di telefono valido.</target>
+            </trans-unit>
+            <trans-unit id="4">
+                <source>The value {{ value }} is not formatted as an international phone number.</source>
+                <target>Il valore {{ value }} non è nel formato internazionale di un numero di telefono.</target>
+            </trans-unit>
+            <trans-unit id="5">
+                <source>The phone number {{ value }} is too short.</source>
+                <target>Il numero di telefono {{ value }} è troppo corto.</target>
+            </trans-unit>
+            <trans-unit id="6">
+                <source>The phone number {{ value }} is too long.</source>
+                <target>Il numero di telefono {{ value }} è troppo lungo.</target>
+            </trans-unit>
+            <trans-unit id="7">
+                <source>The phone number {{ value }} does not exist.</source>
+                <target>Il numero di telefono {{ value }} non esiste.</target>
+            </trans-unit>
+            <trans-unit id="8">
+                <source>The value {{ value }} is not an accepted phone number type.</source>
+                <target>Il valore {{ value }} non è un tipo di numero di telefono accettato.</target>
+            </trans-unit>
+            <trans-unit id="9">
+                <source>The value {{ value }} is not a valid landline phone number.</source>
+                <target>Il valore {{ value }} non è un numero di telefono fisso valido.</target>
+            </trans-unit>
+            <trans-unit id="10">
+                <source>The value {{ value }} is not a valid mobile phone number.</source>
+                <target>Il valore {{ value }} non è un numero di cellulare valido.</target>
+            </trans-unit>
+            <trans-unit id="11">
+                <source>The float precision is limited to {{ scale }} numbers.</source>
+                <target>La precisione è limitata a {{ scale }} cifre decimali.</target>
+            </trans-unit>
+            <trans-unit id="12">
+                <source>The value {{ value }} is not a valid timezone.</source>
+                <target>Il valore {{ value }} non è un fuso orario valido.</target>
+            </trans-unit>
+            <trans-unit id="13">
+                <source>The value {{ value }} is not a valid SIREN number.</source>
+                <target>Il valore {{ value }} non è un numero SIREN valido.</target>
+            </trans-unit>
+            <trans-unit id="14">
+                <source>The value {{ value }} is not a valid RNA identifier.</source>
+                <target>Il valore {{ value }} non è un identificativo RNA valido.</target>
+            </trans-unit>
+            <trans-unit id="15">
+                <source>The intra-EU VAT number {{ value }} is not valid.</source>
+                <target>Il numero di partita IVA intracomunitaria {{ value }} non è valido.</target>
+            </trans-unit>
+            <trans-unit id="16">
+                <source>The Italian Fiscal Code {{ value }} is not valid.</source>
+                <target>Il codice fiscale {{ value }} non è valido.</target>
+            </trans-unit>
+            <trans-unit id="17">
+                <source>The Dutch KVK Number {{ value }} is not valid.</source>
+                <target>Il numero KVK olandese {{ value }} non è valido.</target>
+            </trans-unit>
+            <trans-unit id="18">
+                <source>The Belgian Enterprise Number {{ value }} is not valid.</source>
+                <target>Il numero d'impresa belga {{ value }} non è valido.</target>
+            </trans-unit>
+            <trans-unit id="19">
+                <source>The Belgian Enterprise Number {{ value }} has an invalid checksum.</source>
+                <target>Il numero d'impresa belga {{ value }} ha una cifra di controllo non valida.</target>
+            </trans-unit>
+            <trans-unit id="20">
+                <source>The Spanish NIF {{ value }} is not valid.</source>
+                <target>Il NIF spagnolo {{ value }} non è valido.</target>
+            </trans-unit>
+            <trans-unit id="21">
+                <source>The value {{ value }} is not a valid postal code.</source>
+                <target>Il valore {{ value }} non è un codice postale valido.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>The country {{ country }} is unknown.</source>
+                <target>Il paese {{ country }} è sconosciuto.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>The postal code must be provided.</source>
+                <target>Il codice postale è obbligatorio.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>There is no postal code system in the country {{ country }}.</source>
+                <target>Nel paese {{ country }} non esiste un sistema di codici postali.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>The value {{ value }} is not a valid employer identification number.</source>
+                <target>Il valore {{ value }} non è un numero EIN valido.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>The value {{ value }} is not a valid US Social Security Number.</source>
+                <target>Il valore {{ value }} non è un numero di previdenza sociale statunitense valido.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>The value {{ value }} is not a valid set of last four digits of a US Social Security Number.</source>
+                <target>Il valore {{ value }} non corrisponde alle ultime 4 cifre di un numero di previdenza sociale statunitense.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>The phone number {{ value }} does not have a valid country code.</source>
+                <target>Il numero di telefono {{ value }} non ha un prefisso internazionale valido.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

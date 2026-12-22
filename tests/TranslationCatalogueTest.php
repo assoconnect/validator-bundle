@@ -6,7 +6,10 @@ namespace AssoConnect\ValidatorBundle\Tests;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
+use ReflectionClass;
+use ReflectionProperty;
 use SimpleXMLElement;
+use Symfony\Component\Validator\Constraint;
 
 /**
  * Nothing fails at runtime when a catalogue is missing or incomplete: the violation message simply falls
@@ -18,7 +21,7 @@ class TranslationCatalogueTest extends TestCase
     private const string REFERENCE_LOCALE = 'en';
 
     /** Every locale the catalogues are expected to cover. */
-    private const array EXPECTED_LOCALES = ['en', 'fr', 'es'];
+    private const array EXPECTED_LOCALES = ['en', 'fr', 'es', 'it', 'nl'];
 
     /** @return iterable<string, array{locale: string}> */
     public static function provideLocales(): iterable
@@ -54,6 +57,63 @@ class TranslationCatalogueTest extends TestCase
                 sprintf('Message "%s" has no %s translation.', $unit->children()->source, $locale)
             );
         }
+    }
+
+    #[DataProvider('provideLocales')]
+    public function testEveryMessageCarriesTheReferencePlaceholders(string $locale): void
+    {
+        foreach ($this->units($locale) as $unit) {
+            self::assertSame(
+                self::placeholders((string) $unit->children()->source),
+                self::placeholders((string) $unit->children()->target),
+                sprintf('Message "%s" does not carry the same placeholders in %s.', $unit->children()->source, $locale)
+            );
+        }
+    }
+
+    public function testEveryConstraintMessageIsInTheReferenceCatalogue(): void
+    {
+        self::assertSame([], array_values(array_diff(
+            self::constraintMessages(),
+            $this->sources(self::REFERENCE_LOCALE)
+        )));
+    }
+
+    /** @return list<string> */
+    private static function constraintMessages(): array
+    {
+        $files = glob(__DIR__ . '/../src/Validator/Constraints/*.php');
+        self::assertIsArray($files);
+
+        $messages = [];
+        foreach ($files as $file) {
+            $class = 'AssoConnect\\ValidatorBundle\\Validator\\Constraints\\' . basename($file, '.php');
+            if (!is_subclass_of($class, Constraint::class)) {
+                continue;
+            }
+            $reflection = new ReflectionClass($class);
+            $members = [...$reflection->getReflectionConstants(), ...$reflection->getProperties()];
+            foreach ($members as $member) {
+                $isOwn = str_starts_with($member->class, 'AssoConnect\\');
+                $value = $member instanceof ReflectionProperty ? $member->getDefaultValue() : $member->getValue();
+                if ($isOwn && is_string($value) && 1 === preg_match('/message$/i', $member->name)) {
+                    $messages[] = $value;
+                }
+            }
+        }
+        self::assertNotEmpty($messages);
+
+        return array_values(array_unique($messages));
+    }
+
+    /** @return list<string> */
+    private static function placeholders(string $message): array
+    {
+        preg_match_all('/\{\{ \w+ \}\}/', $message, $matches);
+        $placeholders = array_unique($matches[0]);
+        sort($placeholders);
+
+        return $placeholders;
     }
 
     private static function catalogPath(string $locale): string

@@ -43,8 +43,8 @@
                 <target>La valeur {{ value }} n'est pas un numéro de téléphone portable valide.</target>
             </trans-unit>
             <trans-unit id="11">
-                <source>The float precision is limited to {{ precision }} numbers.</source>
-                <target>La précision est limitée à {{ precision }} chiffres après la virgule.</target>
+                <source>The float precision is limited to {{ scale }} numbers.</source>
+                <target>La précision est limitée à {{ scale }} chiffres après la virgule.</target>
             </trans-unit>
             <trans-unit id="12">
                 <source>The value {{ value }} is not a valid timezone.</source>
@@ -61,6 +61,58 @@
             <trans-unit id="15">
                 <source>The intra-EU VAT number {{ value }} is not valid.</source>
                 <target>Le numéro de TVA intra-communautaire {{ value }} n'est pas valide.</target>
+            </trans-unit>
+            <trans-unit id="16">
+                <source>The Italian Fiscal Code {{ value }} is not valid.</source>
+                <target>Le code fiscal italien {{ value }} n'est pas valide.</target>
+            </trans-unit>
+            <trans-unit id="17">
+                <source>The Dutch KVK Number {{ value }} is not valid.</source>
+                <target>Le numéro KVK néerlandais {{ value }} n'est pas valide.</target>
+            </trans-unit>
+            <trans-unit id="18">
+                <source>The Belgian Enterprise Number {{ value }} is not valid.</source>
+                <target>Le numéro d'entreprise belge {{ value }} n'est pas valide.</target>
+            </trans-unit>
+            <trans-unit id="19">
+                <source>The Belgian Enterprise Number {{ value }} has an invalid checksum.</source>
+                <target>La clé de contrôle du numéro d'entreprise belge {{ value }} est invalide.</target>
+            </trans-unit>
+            <trans-unit id="20">
+                <source>The Spanish NIF {{ value }} is not valid.</source>
+                <target>Le NIF espagnol {{ value }} n'est pas valide.</target>
+            </trans-unit>
+            <trans-unit id="21">
+                <source>The value {{ value }} is not a valid postal code.</source>
+                <target>La valeur {{ value }} n'est pas un code postal valide.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>The country {{ country }} is unknown.</source>
+                <target>Le pays {{ country }} est inconnu.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>The postal code must be provided.</source>
+                <target>Le code postal doit être renseigné.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>There is no postal code system in the country {{ country }}.</source>
+                <target>Il n'y a pas de code postal dans le pays {{ country }}.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>The value {{ value }} is not a valid employer identification number.</source>
+                <target>La valeur {{ value }} n'est pas un numéro EIN valide.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>The value {{ value }} is not a valid US Social Security Number.</source>
+                <target>La valeur {{ value }} n'est pas un numéro de sécurité sociale américain valide.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>The value {{ value }} is not a valid set of last four digits of a US Social Security Number.</source>
+                <target>La valeur {{ value }} ne correspond pas aux 4 derniers chiffres d'un numéro de sécurité sociale américain.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>The phone number {{ value }} does not have a valid country code.</source>
+                <target>L'indicatif pays du numéro de téléphone {{ value }} n'est pas valide.</target>
             </trans-unit>
         </body>
     </file>
