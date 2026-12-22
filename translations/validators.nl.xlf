@@ -114,6 +114,10 @@
                 <source>The phone number {{ value }} does not have a valid country code.</source>
                 <target>Het telefoonnummer {{ value }} heeft geen geldige landcode.</target>
             </trans-unit>
+            <trans-unit id="29">
+                <source>The value {{ value }} is not a valid SIRET number.</source>
+                <target>De waarde {{ value }} is geen geldig SIRET-nummer.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

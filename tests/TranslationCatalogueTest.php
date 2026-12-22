@@ -92,7 +92,11 @@ class TranslationCatalogueTest extends TestCase
                 continue;
             }
             $reflection = new ReflectionClass($class);
-            $members = [...$reflection->getReflectionConstants(), ...$reflection->getProperties()];
+            $properties = array_filter(
+                $reflection->getProperties(),
+                static fn (ReflectionProperty $property): bool => $property->hasDefaultValue()
+            );
+            $members = [...$reflection->getReflectionConstants(), ...$properties];
             foreach ($members as $member) {
                 $isOwn = str_starts_with($member->class, 'AssoConnect\\');
                 $value = $member instanceof ReflectionProperty ? $member->getDefaultValue() : $member->getValue();
