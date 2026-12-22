@@ -43,8 +43,8 @@
                 <target>The value {{ value }} is not a valid mobile phone number.</target>
             </trans-unit>
             <trans-unit id="11">
-                <source>The float precision is limited to {{ precision }} numbers.</source>
-                <target>The float precision is limited to {{ precision }} numbers.</target>
+                <source>The float precision is limited to {{ scale }} numbers.</source>
+                <target>The float precision is limited to {{ scale }} numbers.</target>
             </trans-unit>
             <trans-unit id="12">
                 <source>The value {{ value }} is not a valid timezone.</source>
@@ -61,6 +61,62 @@
             <trans-unit id="15">
                 <source>The intra-EU VAT number {{ value }} is not valid.</source>
                 <target>The intra-EU VAT number {{ value }} is not valid.</target>
+            </trans-unit>
+            <trans-unit id="16">
+                <source>The Italian Fiscal Code {{ value }} is not valid.</source>
+                <target>The Italian Fiscal Code {{ value }} is not valid.</target>
+            </trans-unit>
+            <trans-unit id="17">
+                <source>The Dutch KVK Number {{ value }} is not valid.</source>
+                <target>The Dutch KVK Number {{ value }} is not valid.</target>
+            </trans-unit>
+            <trans-unit id="18">
+                <source>The Belgian Enterprise Number {{ value }} is not valid.</source>
+                <target>The Belgian Enterprise Number {{ value }} is not valid.</target>
+            </trans-unit>
+            <trans-unit id="19">
+                <source>The Belgian Enterprise Number {{ value }} has an invalid checksum.</source>
+                <target>The Belgian Enterprise Number {{ value }} has an invalid checksum.</target>
+            </trans-unit>
+            <trans-unit id="20">
+                <source>The Spanish NIF {{ value }} is not valid.</source>
+                <target>The Spanish NIF {{ value }} is not valid.</target>
+            </trans-unit>
+            <trans-unit id="21">
+                <source>The value {{ value }} is not a valid postal code.</source>
+                <target>The value {{ value }} is not a valid postal code.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>The country {{ country }} is unknown.</source>
+                <target>The country {{ country }} is unknown.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>The postal code must be provided.</source>
+                <target>The postal code must be provided.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>There is no postal code system in the country {{ country }}.</source>
+                <target>There is no postal code system in the country {{ country }}.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>The value {{ value }} is not a valid employer identification number.</source>
+                <target>The value {{ value }} is not a valid employer identification number.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>The value {{ value }} is not a valid US Social Security Number.</source>
+                <target>The value {{ value }} is not a valid US Social Security Number.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>The value {{ value }} is not a valid set of last four digits of a US Social Security Number.</source>
+                <target>The value {{ value }} is not a valid set of last four digits of a US Social Security Number.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>The phone number {{ value }} does not have a valid country code.</source>
+                <target>The phone number {{ value }} does not have a valid country code.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>The value {{ value }} is not a valid SIRET number.</source>
+                <target>The value {{ value }} is not a valid SIRET number.</target>
             </trans-unit>
         </body>
     </file>

@@ -14,6 +14,7 @@ use Symfony\Component\Validator\Constraints\Luhn;
 class FrenchSiret extends Luhn
 {
     public const INVALID_FORMAT_ERROR = 'cbe06561-776e-45c2-b33c-a73141746d43';
+    public const string MESSAGE = 'The value {{ value }} is not a valid SIRET number.';
 
     /**
      * @param array<string>|null $groups
@@ -25,7 +26,7 @@ class FrenchSiret extends Luhn
         mixed $payload = null,
     ) {
         parent::__construct(
-            message: $message ?? 'The value {{ value }} is not a valid SIRET number.',
+            message: $message ?? self::MESSAGE,
             groups: $groups,
             payload: $payload,
         );
